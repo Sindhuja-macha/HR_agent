@@ -1,0 +1,7 @@
+Name: Rahul Verma
+Skills: Basic Python, Data Analysis, SQL, Tableau
+Years of Experience: 1.5 years
+Education: Bachelor of Business Administration
+Projects:
+- ML experience is coursework only. Completed an introductory python coding module bootcamp class.
+- Constructed analysis spreadsheets showing sales growth velocity metrics.

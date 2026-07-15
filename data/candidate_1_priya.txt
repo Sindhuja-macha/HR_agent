@@ -1,0 +1,7 @@
+Name: Priya Nair
+Skills: Python, PyTorch, Machine Learning Core, Git, Docker
+Years of Experience: 2.5 years
+Education: Bachelor of Science in Computer Science
+Projects:
+- Led a 3-person ML project mapping predictive pricing indicators, shipped using PyTorch.
+- Shipped production microservice wrapper using Python web APIs.
